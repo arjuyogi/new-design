@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Design the cake of your dreams, drag by drag. Freshly baked cakes made with care."
+    >
+    <title>SweetCraft Cakes — Design the cake of your dreams</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="page-width header-inner">
+        <a class="brand" href="#top" aria-label="SweetCraft Cakes home">SweetCraft Cakes</a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a class="navigation-link" href="#how-it-works">How it works</a>
+          <a class="navigation-link" href="#designer">Designer</a>
+          <a class="navigation-link" href="#orders">My orders</a>
+          <a class="navigation-link cart-navigation-link" href="#cart">Cart <span id="cart-count">0</span></a>
+          <a class="button button-small" href="#designer">Design your cake</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero page-width" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Made by you, baked by us</p>
+          <h1 id="hero-title">
+            Design the cake of<br class="desktop-break">
+            your dreams, <span class="accent-text">drag by<br class="desktop-break"> drag.</span>
+          </h1>
+          <p class="hero-description">
+            Pick a base, add toppings, watch the price update live, then place your order.
+            No baking degree needed.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#designer">
+              Start designing <span class="button-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="button button-outline" href="#how-it-works">See how it works</a>
+          </div>
+          <ul class="trust-points" aria-label="Our promises">
+            <li>Freshly baked</li>
+            <li>Made with care</li>
+            <li>Delivery available</li>
+          </ul>
+        </div>
+
+        <div class="cake-art">
+          <span class="cake-backdrop"></span>
+          <span class="decoration decoration-blue"></span>
+          <span class="decoration decoration-red"></span>
+          <span class="sparkle sparkle-one"></span>
+          <span class="sparkle sparkle-two"></span>
+          <span class="cake-shadow"></span>
+          <span class="cake-tier cake-tier-bottom">
+            <span class="cake-filling"></span>
+          </span>
+          <span class="cake-tier cake-tier-top">
+            <span class="cake-filling"></span>
+          </span>
+          <span class="candle">
+            <span class="candle-flame"></span>
+          </span>
+          <img
+            class="cake-photo"
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85"
+            alt="A freshly decorated strawberry and cream layer cake"
+          >
+        </div>
+      </section>
+
+      <section class="designer-section" id="designer" aria-labelledby="designer-title">
+        <div class="page-width">
+          <div class="designer-heading">
+            <div>
+              <p class="eyebrow">Your cake, your canvas</p>
+              <h2 id="designer-title">The sweetest kind of <span class="accent-text">hands-on.</span></h2>
+            </div>
+            <p>Choose your cake, then add a little (or a lot) of lovely.</p>
+          </div>
+
+          <div class="designer-layout">
+            <aside class="designer-panel customization-panel" aria-label="Cake customization">
+              <div class="panel-heading">
+                <span class="panel-step">01</span>
+                <div>
+                  <h3>Make it yours</h3>
+                  <p>Start with the perfect base</p>
+                </div>
+              </div>
+
+              <span class="control-label">Cake shape</span>
+              <div class="choice-grid shape-choices" role="group" aria-label="Cake shape">
+                <button class="choice-button shape-choice is-active" type="button" data-option="shape" data-value="round" aria-pressed="true">
+                  <span class="shape-swatch shape-swatch-round" aria-hidden="true"></span>Round
+                </button>
+                <button class="choice-button shape-choice" type="button" data-option="shape" data-value="square" aria-pressed="false">
+                  <span class="shape-swatch shape-swatch-square" aria-hidden="true"></span>Square
+                </button>
+                <button class="choice-button shape-choice" type="button" data-option="shape" data-value="heart" aria-pressed="false">
+                  <span class="shape-swatch shape-swatch-heart" aria-hidden="true"></span>Heart
+                </button>
+              </div>
+
+              <label class="control-label" for="cake-size">Cake size</label>
+              <select class="select-control" id="cake-size" name="size">
+                <option value="small">Small · serves 6</option>
+                <option value="medium" selected>Medium · serves 10</option>
+                <option value="large">Large · serves 16</option>
+              </select>
+
+              <label class="control-label" for="cake-flavor">Cake flavor</label>
+              <select class="select-control" id="cake-flavor" name="flavor">
+                <option value="chocolate">Chocolate</option>
+                <option value="vanilla" selected>Vanilla</option>
+                <option value="strawberry">Strawberry</option>
+                <option value="redVelvet">Red Velvet</option>
+                <option value="blackForest">Black Forest</option>
+              </select>
+
+              <label class="control-label" for="cake-filling">Cake filling</label>
+              <select class="select-control" id="cake-filling" name="filling">
+                <option value="vanilla">Vanilla cream</option>
+                <option value="chocolate">Chocolate ganache</option>
+                <option value="strawberry">Strawberry preserve</option>
+                <option value="raspberry">Raspberry compote</option>
+                <option value="caramel">Salted caramel</option>
+              </select>
+
+              <label class="control-label" for="cake-tiers">Number of tiers</label>
+              <select class="select-control" id="cake-tiers" name="tiers">
+                <option value="1">1 tier</option>
+                <option value="2">2 tiers (+$18)</option>
+                <option value="3">3 tiers (+$34)</option>
+              </select>
+
+              <label class="control-label" for="cake-message">Message on cake</label>
+              <input class="select-control" id="cake-message" name="message" maxlength="40" placeholder="Happy birthday!" autocomplete="off">
+
+              <span class="control-label">Buttercream</span>
+              <div class="frosting-choices" role="group" aria-label="Frosting color">
+                <button class="frosting-choice is-active" type="button" data-option="frosting" data-value="white" aria-label="White frosting" aria-pressed="true" style="--swatch:#fff7e9"></button>
+                <button class="frosting-choice" type="button" data-option="frosting" data-value="pink" aria-label="Pink frosting" aria-pressed="false" style="--swatch:#f4a8ba"></button>
+                <button class="frosting-choice" type="button" data-option="frosting" data-value="chocolate" aria-label="Chocolate frosting" aria-pressed="false" style="--swatch:#70412e"></button>
+                <button class="frosting-choice" type="button" data-option="frosting" data-value="cream" aria-label="Cream frosting" aria-pressed="false" style="--swatch:#eddaa9"></button>
+                <button class="frosting-choice" type="button" data-option="frosting" data-value="lavender" aria-label="Lavender frosting" aria-pressed="false" style="--swatch:#b7a3d8"></button>
+              </div>
+              <p class="frosting-name" id="frosting-name">Vanilla bean buttercream</p>
+            </aside>
+
+            <section class="designer-panel preview-panel" aria-label="Interactive cake preview">
+              <div class="preview-toolbar">
+                <div>
+                  <span class="panel-step">02</span>
+                  <span class="toolbar-title">Your masterpiece</span>
+                </div>
+                <button class="preview-button" id="preview-button" type="button" aria-pressed="false">
+                  <span aria-hidden="true">◉</span> Preview
+                </button>
+              </div>
+              <p class="preview-hint" id="preview-hint">Drag a treat onto your cake, or tap a topping then tap the cake.</p>
+              <div class="cake-stage" id="cake-stage" aria-label="Cake decorating area. Select a topping, then place it here." role="group" tabindex="0">
+                <div class="preview-cake-shadow" aria-hidden="true"></div>
+                <div class="cake" id="cake">
+                  <div class="cake-body">
+                    <span class="cake-layer layer-one"></span>
+                    <span class="cake-layer layer-two"></span>
+                    <span class="cake-layer layer-three"></span>
+                    <span class="cake-filling-line"></span>
+                    <span class="cake-drips" aria-hidden="true"></span>
+                  </div>
+                  <div class="extra-tier extra-tier-middle" aria-hidden="true"></div>
+                  <div class="extra-tier extra-tier-top" aria-hidden="true"></div>
+                  <div class="cake-top" id="cake-top">
+                    <span class="frosting-ripple ripple-one"></span>
+                    <span class="frosting-ripple ripple-two"></span>
+                    <span class="frosting-edge" aria-hidden="true"></span>
+                    <div class="decoration-layer" id="decoration-layer" aria-label="Placed cake decorations"></div>
+                    <span class="cake-message" id="cake-message-preview"></span>
+                    <span class="cake-center-detail" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <span class="preview-sparkle sparkle-left" aria-hidden="true"></span>
+                <span class="preview-sparkle sparkle-right" aria-hidden="true"></span>
+              </div>
+              <p class="stage-instruction">Add pieces one at a time; tap again to scatter more. Select one to resize or rotate it.</p>
+              <div class="preview-summary" id="preview-summary" aria-live="polite">
+                <span class="summary-dot" aria-hidden="true"></span>
+                <span id="summary-text">A medium vanilla cake · no toppings yet</span>
+              </div>
+            </section>
+
+            <aside class="designer-panel toppings-panel" aria-label="Topping collection and selected decoration controls">
+              <div class="panel-heading toppings-heading">
+                <span class="panel-step">03</span>
+                <div>
+                  <h3>Add the magic</h3>
+                  <p>Pick your finishing touches</p>
+                </div>
+              </div>
+              <div class="category-list" role="group" aria-label="Decoration categories">
+                <button class="category-button is-active" type="button" data-category="fruits" aria-pressed="true">Fruits</button>
+                <button class="category-button" type="button" data-category="chocolates" aria-pressed="false">Chocolates</button>
+                <button class="category-button" type="button" data-category="cream" aria-pressed="false">Cream</button>
+                <button class="category-button" type="button" data-category="candies" aria-pressed="false">Candies</button>
+                <button class="category-button" type="button" data-category="flowers" aria-pressed="false">Flowers</button>
+                <button class="category-button" type="button" data-category="sprinkles" aria-pressed="false">Sprinkles</button>
+              </div>
+              <div class="topping-grid" id="topping-grid" aria-label="Available toppings"></div>
+
+              <div class="selected-controls" id="selected-controls">
+                <div class="selected-heading">
+                  <div>
+                    <span class="control-label">Selected decoration</span>
+                    <p id="selected-name">Nothing selected</p>
+                  </div>
+                  <button class="icon-button remove-button" id="remove-topping" type="button" aria-label="Remove selected topping" disabled>×</button>
+                </div>
+                <label class="range-control" for="topping-size">
+                  <span>Size</span><output id="size-output" for="topping-size">100%</output>
+                  <input id="topping-size" type="range" min="60" max="160" value="100" step="5" disabled>
+                </label>
+                <div class="rotate-row">
+                  <span>Turn it</span>
+                  <button class="icon-button rotate-button" id="rotate-left" type="button" aria-label="Rotate selected topping left" disabled>↶</button>
+                  <button class="icon-button rotate-button" id="rotate-right" type="button" aria-label="Rotate selected topping right" disabled>↷</button>
+                </div>
+              </div>
+
+              <div class="quantity-summary" aria-live="polite">
+                <span class="control-label">On your cake</span>
+                <p id="topping-summary">No toppings yet — let’s change that!</p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="designer-footer">
+            <div class="history-actions">
+              <button class="utility-button" id="undo-button" type="button" disabled><span aria-hidden="true">↶</span> Undo</button>
+              <button class="utility-button" id="redo-button" type="button" disabled><span aria-hidden="true">↷</span> Redo</button>
+              <button class="utility-button reset-button" id="reset-button" type="button"><span aria-hidden="true">⟲</span> Reset</button>
+              <button class="utility-button" id="save-button" type="button"><span aria-hidden="true">♡</span> Save design</button>
+              <button class="button button-primary add-cart-button" id="add-to-cart" type="button">Add to cart</button>
+            </div>
+            <div class="price-display" aria-live="polite">
+              <span>Total estimate</span>
+              <strong id="total-price">$0.00</strong>
+            </div>
+          </div>
+          <p class="save-status" id="save-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="commerce-section page-width" id="cart" aria-labelledby="cart-title">
+        <div class="section-heading commerce-heading">
+          <div>
+            <p class="eyebrow">Ready when you are</p>
+            <h2 id="cart-title">Your cart</h2>
+          </div>
+          <p class="section-intro">Your saved designs stay here when you come back.</p>
+        </div>
+        <div id="cart-items" class="cart-items" aria-live="polite"></div>
+        <p id="cart-empty" class="empty-message">Your cart is waiting for something sweet. Design a cake to get started.</p>
+        <div class="cart-total-row">
+          <span>Cart subtotal</span>
+          <strong id="cart-subtotal">$0.00</strong>
+        </div>
+        <a class="button button-primary checkout-link" href="#checkout" id="checkout-link">Continue to checkout</a>
+      </section>
+
+      <section class="checkout-section" id="checkout" aria-labelledby="checkout-title">
+        <div class="page-width">
+          <div class="section-heading commerce-heading">
+            <div>
+              <p class="eyebrow">A few final details</p>
+              <h2 id="checkout-title">Delivery & checkout</h2>
+            </div>
+            <p class="section-intro">Orders are saved securely by the shop. Online payments require configured provider credentials.</p>
+          </div>
+          <div class="checkout-layout">
+            <form id="checkout-form" class="checkout-form">
+              <label for="customer-name">Your name</label>
+              <input id="customer-name" name="name" required maxlength="100" autocomplete="name">
+              <label for="customer-phone">Phone number</label>
+              <input id="customer-phone" name="phone" type="tel" required maxlength="30" autocomplete="tel">
+              <label for="customer-email">Email address</label>
+              <input id="customer-email" name="email" type="email" required maxlength="254" autocomplete="email">
+              <label for="delivery-address">Delivery address</label>
+              <textarea id="delivery-address" name="address" required maxlength="500" rows="3" autocomplete="street-address"></textarea>
+              <div class="delivery-fields">
+                <div>
+                  <label for="delivery-date">Delivery date</label>
+                  <input id="delivery-date" name="date" type="date" required>
+                </div>
+                <div>
+                  <label for="delivery-time">Delivery time</label>
+                  <select id="delivery-time" name="time" required>
+                    <option value="">Choose a time</option>
+                    <option>09:00–12:00</option>
+                    <option>12:00–15:00</option>
+                    <option>15:00–18:00</option>
+                    <option>18:00–20:00</option>
+                  </select>
+                </div>
+              </div>
+              <label for="special-instructions">Special instructions (optional)</label>
+              <textarea id="special-instructions" name="instructions" maxlength="1000" rows="3"></textarea>
+              <fieldset class="payment-options">
+                <legend>Payment method</legend>
+                <label><input type="radio" name="payment" value="cod" checked> Cash on delivery</label>
+                <label><input type="radio" name="payment" value="esewa"> eSewa</label>
+                <label><input type="radio" name="payment" value="khalti"> Khalti</label>
+              </fieldset>
+              <p class="payment-notice" id="payment-notice" role="status">Cash on delivery is available. eSewa and Khalti require server credentials and a public callback URL.</p>
+              <button class="button button-primary place-order-button" type="submit">Place order</button>
+              <p id="checkout-status" class="checkout-status" role="status" aria-live="polite"></p>
+            </form>
+            <aside class="order-summary" aria-labelledby="order-summary-title">
+              <h3 id="order-summary-title">Order summary</h3>
+              <div id="checkout-summary"></div>
+              <div class="summary-price-row"><span>Delivery</span><strong id="delivery-charge">$0.00</strong></div>
+              <div class="summary-price-row summary-grand-total"><span>Total payable</span><strong id="checkout-total">$0.00</strong></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="orders-section page-width" id="orders" aria-labelledby="orders-title">
+        <div class="section-heading commerce-heading">
+          <div>
+            <p class="eyebrow">Your sweet moments</p>
+            <h2 id="orders-title">Order history</h2>
+          </div>
+          <p class="section-intro">This browser securely remembers the private key for your orders.</p>
+        </div>
+        <div id="order-history" class="order-history"><p class="empty-message">Your placed orders will appear here.</p></div>
+        <details class="admin-tools">
+          <summary>Shop order management</summary>
+          <p>Admin access requires the server-side ADMIN_API_KEY. Never put this key in frontend code.</p>
+          <form id="admin-form" class="admin-form">
+            <label for="admin-key">Admin API key</label>
+            <input id="admin-key" type="password" autocomplete="off" required>
+            <button class="utility-button" type="submit">Load orders</button>
+          </form>
+          <div id="admin-orders" aria-live="polite"></div>
+        </details>
+      </section>
+
+      <section class="confirmation-section" id="order-confirmation" hidden aria-live="polite">
+        <div class="page-width confirmation-card">
+          <p class="eyebrow">Order received</p>
+          <h2>Thank you for choosing SweetCraft.</h2>
+          <p id="confirmation-message"></p>
+        </div>
+      </section>
+
+      <section class="how-it-works page-width" id="how-it-works" aria-labelledby="steps-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">As easy as one, two, treat</p>
+            <h2 id="steps-title">How it works</h2>
+          </div>
+          <p class="section-intro">From blank cake to brilliant centerpiece in four sweet little steps.</p>
+        </div>
+
+        <ol class="step-cards">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <span class="step-icon step-icon-base" aria-hidden="true"></span>
+            <h3>Pick a base</h3>
+            <p>Start with the cake that feels right for your celebration.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <span class="step-icon step-icon-topping" aria-hidden="true"></span>
+            <h3>Add toppings</h3>
+            <p>Drag on your favorite toppings and make it your own.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <span class="step-icon step-icon-price" aria-hidden="true"></span>
+            <h3>Watch the price</h3>
+            <p>Your price updates as you add the finishing touches.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">04</span>
+            <span class="step-icon step-icon-order" aria-hidden="true">✓</span>
+            <h3>Place your order</h3>
+            <p>Once your design is just right, place your order.</p>
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="page-width"><span>SweetCraft Cakes</span><span>Freshly baked, made with care.</span></div>
+    </footer>
+  </body>
+</html>

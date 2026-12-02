@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs><linearGradient id="choc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a66b48"/><stop offset=".35" stop-color="#5a3024"/><stop offset=".72" stop-color="#351a17"/><stop offset="1" stop-color="#9a5d40"/></linearGradient></defs>
+  <path d="M19 78C8 52 21 24 47 20c18-3 30 10 25 25-4 12-21 13-27 4-5-8 2-17 10-17 7 0 10 7 6 11" fill="none" stroke="url(#choc)" stroke-width="13" stroke-linecap="round"/>
+  <path d="M29 79c-1-18 9-30 20-31 8-1 14 5 11 11" fill="none" stroke="#c08862" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M43 26c11-5 21 1 22 9" fill="none" stroke="#e0b08b" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+</svg>

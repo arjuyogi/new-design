@@ -1,0 +1,13 @@
+{
+  "name": "sweetcraft-cakes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SweetCraft Cakes designer and SQLite-backed cake ordering website",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
